@@ -1,0 +1,8 @@
+{
+  "name": "Mainframe",
+  "description": "Mainframe — Creative agency and A.R.I.A. Adaptive Response Interface Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
